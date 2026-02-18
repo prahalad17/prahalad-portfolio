@@ -1,0 +1,28 @@
+button {
+  padding: 0.8rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.95rem;
+}
+
+.primary {
+  background-color: #3B82F6;
+  border: none;
+  color: white;
+
+  &:hover {
+    background-color: #2563EB;
+  }
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid #3B82F6;
+  color: #3B82F6;
+
+  &:hover {
+    background-color: rgba(59, 130, 246, 0.1);
+  }
+}

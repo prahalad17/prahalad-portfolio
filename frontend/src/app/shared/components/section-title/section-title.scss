@@ -1,0 +1,16 @@
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  position: relative;
+  color: #E5E7EB;
+
+  &::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 2px;
+    background-color: #3B82F6;
+    margin-top: 8px;
+  }
+}

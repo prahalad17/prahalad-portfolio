@@ -1,0 +1,29 @@
+.projects {
+  padding: 6rem 8%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.project-title {
+  font-size: 1.3rem;
+  color: #E5E7EB;
+  margin-bottom: 1rem;
+}
+
+.project-problem {
+  color: #9CA3AF;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.project-details p {
+  font-size: 0.9rem;
+  color: #9CA3AF;
+  margin-bottom: 0.5rem;
+}

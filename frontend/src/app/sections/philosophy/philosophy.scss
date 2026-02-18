@@ -1,0 +1,29 @@
+.philosophy {
+  padding: 6rem 8%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem;
+}
+
+.philosophy-item h3 {
+  font-size: 1.2rem;
+  color: #E5E7EB;
+  margin-bottom: 0.8rem;
+}
+
+.philosophy-item p {
+  color: #9CA3AF;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+  .philosophy-grid {
+    grid-template-columns: 1fr;
+  }
+}
